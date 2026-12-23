@@ -21,7 +21,7 @@
   function stop() { stopped = true; watcher.disconnect(); clearTimeout(timer); }
 
   function closePanel() { if (!panel) return; panel.note?.save(); panel.host.remove(); panel = null; }
-  function closeStrip() { if (!strip) return; strip.host.remove(); strip = null; }
+  function closeStrip() { if (!strip) return; strip.unwatch?.(); strip.host.remove(); strip = null; }
 
   function moved() {
     if (location.pathname === path) return;
@@ -118,7 +118,7 @@
     const s = strip;
     if (!s.ready || !s.learn || (list === 'following' && !s.person)) return;
     const spot = page.listSpot(document);
-    if (spot) { setTheme(s.box); place(s.host, spot); }
+    if (spot) { setTheme(s.box); place(s.host, spot); s.unwatch ??= draw.keepInView(s.host, s.box); }
     // Check again: the page may have changed while we waited.
     if (!page.listIsOpen(document, handle, list) || location.pathname !== path) return;
     const fresh = [];

@@ -54,6 +54,8 @@ textarea:focus-visible{outline:0}
 .noteTop{display:flex;justify-content:space-between;gap:12px;font-size:13px;line-height:18px;color:var(--soft)}
 .note textarea{display:block;width:100%;min-height:24px;max-height:260px;margin-top:2px;padding:0;border:0;outline:0;background:none;resize:none;field-sizing:content;line-height:20px;overflow-wrap:anywhere}
 .note:focus-within{box-shadow:inset 2px 0 var(--accent)}
+.float{position:fixed;bottom:12px;z-index:3;margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.14)}
+.float[data-theme=dim]{background:#15202b}.float[data-theme=dark]{background:#000}
 .bad{color:#d4183d}.qn:not([data-theme=light]) .bad{color:#ff7a8a}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @container (max-width:480px){.row,.cols{grid-template-columns:minmax(0,1fr) 44px 34px 32px 40px 54px}.cols button,.cols .end{font-size:11px;letter-spacing:-.02em}.head{flex-wrap:wrap}.title{flex-basis:70%}}
@@ -211,5 +213,21 @@ textarea:focus-visible{outline:0}
     box.replaceChildren(el('div', { class: 'head' }, mark(), el('div', { class: 'title', text: title }), el('span', { class: 'end', text: detail })));
   }
 
-  QN.ui = { makeHost, drawPanel, makeNote, drawStrip };
+  // While the user reads down a long list, keep its status line in view at the bottom of the column.
+  // The host keeps its height, so nothing on the page moves.
+  function keepInView(host, box) {
+    const place = () => { const r = host.getBoundingClientRect(); box.style.left = `${r.left + 12}px`; box.style.width = `${r.width - 24}px`; };
+    const set = (on) => {
+      if (on === box.classList.contains('float')) return;
+      host.style.minHeight = on ? `${host.offsetHeight}px` : '';
+      box.classList.toggle('float', on);
+      if (on) place(); else box.removeAttribute('style');
+    };
+    const io = new IntersectionObserver(([e]) => set(host.isConnected && !e.isIntersecting && e.boundingClientRect.top < 60), { rootMargin: '-60px 0px 0px 0px' });
+    const ro = new ResizeObserver(() => { if (box.classList.contains('float')) place(); });
+    io.observe(host); ro.observe(document.documentElement);
+    return () => { io.disconnect(); ro.disconnect(); };
+  }
+
+  QN.ui = { makeHost, drawPanel, makeNote, drawStrip, keepInView };
 })();

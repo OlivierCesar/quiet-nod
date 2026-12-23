@@ -29,3 +29,8 @@ Wider Seen and Pre-seed columns, even header gaps, "Hide" at the far edge, a wid
 | Detail | 8 | On a follower list, the status line is at the top, so it scrolls out of sight while you read. |
 
 Average 8.8, just under the target of 9. The next fix is to keep the list status in view while scrolling.
+
+## Round 3
+
+On a follower list, the status line now moves to the bottom of the column when it scrolls out of sight. The page does not
+move. Checked in the browser test on both layouts, not on live X. Detail goes from 8 to 9, so the average is 9.

@@ -86,7 +86,10 @@ try {
   await check('verified followers list is learned while the user scrolls', async () => {
     await x.go('/first_co/verified_followers'); await x.until(stripHas, '20 rows read'); await x.until(stripHas, '1 known investor or founder');
     for (const n of ['40', '60', '63']) { await x.page.mouse.move(500, 500); await x.page.mouse.wheel(0, 20000); await x.until(stripHas, `${n} rows read`); }
-    assert.equal(await x.page.evaluate(() => Boolean(document.getElementById('quiet-nod-strip').closest('nav, .tabbox'))), false); await shot(x, 'list'); await x.go('/first_co'); await x.until(has, '2 investors and 1 founder seen following');
+    assert.equal(await x.page.evaluate(() => Boolean(document.getElementById('quiet-nod-strip').closest('nav, .tabbox'))), false); 
+    assert.ok(await x.page.evaluate(() => document.getElementById('quiet-nod-strip').getBoundingClientRect().top < 0), 'the list was scrolled');
+    await x.until((p, s) => { const r = s?.getBoundingClientRect(); return r && r.height > 20 && r.top > 0 && r.bottom <= innerHeight; });
+    await shot(x, 'list'); await x.go('/first_co'); await x.until(has, '2 investors and 1 founder seen following');
     assert.deepEqual((await x.names()).sort(), [i1.name, i2.name, f1.name].sort()); await x.until(has, '63 rows of Verified Followers');
   });
   await check('sidebar and "Who to follow" accounts are never counted', async () => { assert.ok(!(await x.names()).includes(i5.name)); });
