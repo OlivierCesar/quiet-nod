@@ -1,0 +1,6097 @@
+{
+ "version": 1,
+ "checked": "2026-12-23",
+ "funds": {
+  "2048 Ventures": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://2048.vc/"
+  },
+  "a16z": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed to growth stage",
+   "source": "https://a16z.com/about/"
+  },
+  "Contrary": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed to scale",
+   "source": "https://contrary.com/"
+  },
+  "Creandum": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed to IPO",
+   "source": "https://creandum.com/"
+  },
+  "Haystack": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Earliest stages",
+   "source": "https://haystack.vc/"
+  },
+  "Initialized Capital": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed stage",
+   "source": "https://initialized.com/"
+  },
+  "Menlo Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://menlovc.com/"
+  },
+  "NextView Ventures": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed",
+   "source": "https://nextview.vc/"
+  },
+  "Obvious Ventures": {},
+  "Pear VC": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Earliest stages",
+   "source": "https://pear.vc/"
+  },
+  "Precursor Ventures": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://precursorvc.com/"
+  },
+  "Seedcamp": {},
+  "Sequoia Capital": {},
+  "8VC": {},
+  "Accel": {},
+  "Amplify Partners": {},
+  "Afore Capital": {
+   "stages": [
+    "pre-seed"
+   ],
+   "stageText": "Pre-seed",
+   "source": "https://www.afore.vc/"
+  },
+  "Bain Capital Ventures": {
+   "stages": [
+    "seed",
+    "early"
+   ],
+   "stageText": "Seed and early",
+   "source": "https://www.baincapitalventures.com/about/"
+  },
+  "Betaworks": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed stage",
+   "source": "https://www.betaworks.com/"
+  },
+  "Conviction": {
+   "stages": [
+    "seed",
+    "early"
+   ],
+   "stageText": "Seed and Series A",
+   "source": "https://www.conviction.com/"
+  },
+  "Craft Ventures": {},
+  "CRV": {
+   "stages": [
+    "seed",
+    "early"
+   ],
+   "stageText": "Seed and Series A",
+   "source": "https://www.crv.com/"
+  },
+  "Eniac Ventures": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed",
+   "source": "https://www.eniac.vc/"
+  },
+  "Felicis": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Starting at seed",
+   "source": "https://www.felicis.com/"
+  },
+  "First Round Capital": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Earliest stages",
+   "source": "https://www.firstround.com/"
+  },
+  "Floodgate": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://www.floodgate.com/"
+  },
+  "Forerunner Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://www.forerunnerventures.com/"
+  },
+  "Garage Capital": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Earliest stages",
+   "source": "https://www.garage.vc/"
+  },
+  "General Catalyst": {},
+  "Golden Ventures": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed stage",
+   "source": "https://www.golden.ventures/"
+  },
+  "Greylock": {},
+  "GV": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed to growth stages",
+   "source": "https://www.gv.com/about"
+  },
+  "Hustle Fund": {
+   "stages": [
+    "pre-seed"
+   ],
+   "stageText": "Pre-seed",
+   "source": "https://www.hustlefund.vc/"
+  },
+  "Index Ventures": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed to IPO",
+   "source": "https://www.indexventures.com/"
+  },
+  "IVP": {},
+  "Khosla Ventures": {},
+  "Kleiner Perkins": {
+   "stages": [
+    "pre-seed",
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Inception to IPO",
+   "source": "https://www.kleinerperkins.com/about/"
+  },
+  "Lerer Hippeau": {},
+  "Lightspeed Venture Partners": {
+   "stages": [
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Seed through growth",
+   "source": "https://www.lsvp.com/"
+  },
+  "Lux Capital": {},
+  "NFX": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://www.nfx.com/"
+  },
+  "Northzone": {
+   "stages": [
+    "pre-seed",
+    "seed",
+    "early",
+    "growth"
+   ],
+   "stageText": "Inception to IPO",
+   "source": "https://www.northzone.com/"
+  },
+  "OMERS Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://www.omersventures.com/"
+  },
+  "Panache Ventures": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://www.panache.vc/"
+  },
+  "Scale Venture Partners": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://www.scalevp.com/"
+  },
+  "South Park Commons": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-idea to seed and beyond",
+   "source": "https://www.southparkcommons.com/fund"
+  },
+  "True Ventures": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Pre-seed and seed",
+   "source": "https://www.trueventures.com/"
+  },
+  "Union Square Ventures": {
+   "stages": [
+    "pre-seed",
+    "seed"
+   ],
+   "stageText": "Earliest stages",
+   "source": "https://www.usv.com/"
+  },
+  "Version One Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://versionone.vc/"
+  },
+  "VITALIZE": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed stage",
+   "source": "https://www.vitalize.vc/about/"
+  },
+  "Weekend Fund": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://weekend.fund/"
+  },
+  "Y Combinator": {
+   "stages": [
+    "seed"
+   ],
+   "stageText": "Seed funding",
+   "source": "https://www.ycombinator.com/about"
+  },
+  "Real Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://realventures.com/"
+  },
+  "Radical Ventures": {},
+  "Inovia Capital": {},
+  "Staircase Ventures": {},
+  "Two Small Fish Ventures": {
+   "stages": [
+    "early"
+   ],
+   "stageText": "Early stage",
+   "source": "https://twosmallfishventures.com/team"
+  },
+  "Oak HC/FT": {},
+  "Social Capital": {},
+  "Lowercase Capital": {},
+  "500 Global": {},
+  "Boldstart Ventures": {},
+  "Bedrock": {},
+  "Dragonfly": {},
+  "Hydrazine Capital": {},
+  "Uncork Capital": {},
+  "Haun Ventures": {},
+  "Basis Set Ventures": {},
+  "Canaan Partners": {},
+  "2929 Entertainment": {},
+  "Paradigm": {},
+  "Founders Fund": {}
+ },
+ "people": [
+  {
+   "handle": "aaref",
+   "name": "Aaref Hilaly",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/aaref-hilaly",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aaron_epstein",
+   "name": "Aaron Epstein",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/aaron-epstein",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "arfrank",
+   "name": "Aaron Frank",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/aaron-frank",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "levie",
+   "name": "Aaron Levie",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Box",
+   "source": "https://www.wikidata.org/wiki/Q4662199",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q4951483",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nayakkayak",
+   "name": "Aatish Nayak",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/aatish-nayak/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lymusing",
+   "name": "Abdul Ly",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Initialized Capital",
+   "source": "https://initialized.com/people",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "abhinavc",
+   "name": "Abhinav Chaturvedi",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/abhinav-chaturvedi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "abhishekm1636",
+   "name": "Abhishek Malani",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/abhishek-malani",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "adaugelli",
+   "name": "Adam D'Augelli",
+   "type": "investor",
+   "role": "Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/adam-daugelli",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "headcaffeinator",
+   "name": "Adam Dorfman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Tower",
+   "source": "https://www.ycombinator.com/companies/tower",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "adamkeatingnl",
+   "name": "Adam Keating",
+   "type": "founder",
+   "role": "Founder",
+   "org": "CoLab",
+   "source": "https://www.ycombinator.com/companies/colab",
+   "stage": "Growth",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AdamMcaskill",
+   "name": "Adam McAskill",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Evidence",
+   "source": "https://www.ycombinator.com/companies/evidence",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "adinatecklu",
+   "name": "Adina Tecklu",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/adina-tecklu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "adityaag",
+   "name": "Aditya Agarwal",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/aditya-agarwal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "anaganath",
+   "name": "Aditya Naganath",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/aditya-naganath/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "anradu",
+   "name": "Adrian Radu",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/adrian-radu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aidangomez",
+   "name": "Aidan Gomez",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Cohere",
+   "source": "https://nextomoro.com/aidan-gomez/",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ajay_bcv",
+   "name": "Ajay Agarwal",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/ajay-agarwal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ajaykam",
+   "name": "Ajay Kamat",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/ajay-kamat/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ajayvashee",
+   "name": "Ajay Vashee",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/ajay-vashee/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alain",
+   "name": "Alain Meier",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Cognito",
+   "source": "https://www.ycombinator.com/companies/cognito",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "albertwenger",
+   "name": "Albert Wenger",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/albert-wenger",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bouazizalex",
+   "name": "Alex Bouaziz",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Deel",
+   "source": "https://www.ycombinator.com/companies/deel",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aleximm",
+   "name": "Alex Immerman",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alexiskold",
+   "name": "Alex Iskold",
+   "type": "investor",
+   "org": "2048 Ventures",
+   "source": "https://2048.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AlexKolicich",
+   "name": "Alex Kolicich",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "8VC",
+   "source": "https://www.8vc.com/team/alex-kolicich",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "atkurland",
+   "name": "Alex Kurland",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/alex-kurland/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alex_lapolice",
+   "name": "Alex LaPolice",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/alex-lapolice",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alexlimbovc",
+   "name": "Alex Lim",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/alex-lim/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "amather",
+   "name": "Alex Mather",
+   "type": "founder",
+   "role": "Founder",
+   "org": "The Athletic",
+   "source": "https://www.ycombinator.com/companies/the-athletic",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "genomicsdoc",
+   "name": "Alex Morgan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/alex-morgan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aniehenke",
+   "name": "Alex Niehenke",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/alex-niehenke",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "arampell",
+   "name": "Alex Rampell",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alexstamos",
+   "name": "Alex Stamos",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/alex-stamos",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alexli00",
+   "name": "Alexander Li",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Bree",
+   "source": "https://www.ycombinator.com/companies/bree",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alex_schmitti",
+   "name": "Alexander Schmitt",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/alexander-schmitt",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alexisohanian",
+   "name": "Alexis Ohanian",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Reddit",
+   "source": "https://www.wikidata.org/wiki/Q4721504",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Alfred_Lin",
+   "name": "Alfred Lin",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/alfred-lin",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "alinawab",
+   "name": "Ali Nawab",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Agentnoon",
+   "source": "https://www.ycombinator.com/companies/agentnoon",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "allenlau",
+   "name": "Allen Lau",
+   "type": "investor",
+   "role": "Operating Partner",
+   "org": "Two Small Fish Ventures",
+   "source": "https://x.com/allenlau",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "theamberyang",
+   "name": "Amber Yang",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/amber-yang",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ameetshah",
+   "name": "Ameet Shah",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Golden Ventures",
+   "source": "https://www.golden.ventures/team",
+   "country": "CA",
+   "city": "Toronto",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "amitku",
+   "name": "Amit Kumar",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/amit-kumar",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "amyerrett",
+   "name": "Amy Errett",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/amy-errett",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "amytongwu",
+   "name": "Amy Wu Martin",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/amy-wu-martin/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "andreesa",
+   "name": "Ana Andreescu",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/ana-andreescu/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "anamitra",
+   "name": "Anamitra Banerji",
+   "type": "investor",
+   "role": "Co-Founder, Managing Partner",
+   "org": "Afore Capital",
+   "source": "https://www.afore.vc/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_AnandDaniel",
+   "name": "Anand Daniel",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/anand-daniel",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "biad_anas",
+   "name": "Anas Biad",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/anas-biad",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "algovc",
+   "name": "Andrei Brasoveanu",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/andrei-brasoveanu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "karpathy",
+   "name": "Andrej Karpathy",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenAI",
+   "source": "https://www.wikidata.org/wiki/Q56037405",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "andrewbeebe",
+   "name": "Andrew Beebe",
+   "type": "investor",
+   "role": "Managing Director",
+   "org": "Obvious Ventures",
+   "source": "https://obvious.com/team/andrew-beebe/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "andrewchen",
+   "name": "Andrew Chen",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "amiklas",
+   "name": "Andrew Miklas",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/andrew-miklas",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "drupeek",
+   "name": "Andrew Peek",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Tilt",
+   "source": "https://www.ycombinator.com/companies/tilt-fka-delphia",
+   "stage": "Growth",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "andrew__reed",
+   "name": "Andrew Reed",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/andrew-reed",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AndrewYNg",
+   "name": "Andrew Y. Ng",
+   "type": "founder",
+   "role": "Founder",
+   "org": "DeepLearning.AI",
+   "source": "https://www.wikidata.org/wiki/Q2846695",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "avironandy",
+   "name": "Andy Hoang",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Aviron Interactive",
+   "source": "https://www.ycombinator.com/companies/aviron-interactive",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "avitus",
+   "name": "Andy Vitus",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/andy-vitus",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aweissman",
+   "name": "Andy Weissman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/andy-weissman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "UnholyCucumber",
+   "name": "Andy Zhang",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Tower",
+   "source": "https://www.ycombinator.com/companies/tower",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "astrange",
+   "name": "Angela Strange",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "angelatytran",
+   "name": "Angela Tran",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Version One Ventures",
+   "source": "https://x.com/angelatytran",
+   "country": "CA",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "illscience",
+   "name": "Anish Acharya",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AnjneyMidha",
+   "name": "Anjney Midha",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ankitcc",
+   "name": "Ankit Chowdhary",
+   "type": "investor",
+   "role": "Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/ankit",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "agupta",
+   "name": "Ankit Gupta",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/ankit-gupta",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "annielamont",
+   "name": "Ann Lamont",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Oak HC/FT",
+   "source": "https://www.wikidata.org/wiki/Q60493791",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "annimaniac",
+   "name": "Ann Miura-Ko",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Floodgate",
+   "source": "https://www.floodgate.com/team/ann-miura-ko",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "annapinol_",
+   "name": "Anna Piñol",
+   "type": "investor",
+   "role": "Partner",
+   "org": "NFX",
+   "source": "https://www.nfx.com/team/anna-pinol",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "anoushkavaswani",
+   "name": "Anoushka Vaswani",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/anoushka-vaswani",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "anthonydgs",
+   "name": "Anthony De Guzman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Breezeful",
+   "source": "https://www.ycombinator.com/companies/breezeful",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "antoine_moyroud",
+   "name": "Antoine Moyroud",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/antoine-moyroud",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "apoorva_mehta",
+   "name": "Apoorva Mehta",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Instacart",
+   "source": "https://www.ycombinator.com/companies/instacart",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "arasha",
+   "name": "Arash Afrakhteh",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/arash-afrakhteh/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "arashf",
+   "name": "Arash Ferdowsi",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Dropbox",
+   "source": "https://www.ycombinator.com/companies/dropbox",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AravSrinivas",
+   "name": "Aravind Srinivas",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Perplexity AI",
+   "source": "https://www.wikidata.org/wiki/Q120492201",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AgrawalArian",
+   "name": "Arian Agrawal",
+   "type": "investor",
+   "role": "Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/arian",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "atseitlin",
+   "name": "Ariel Tseitlin",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/ariel-tseitlin",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "narayanarjun",
+   "name": "Arjun Narayan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/arjun-narayan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "arthurmensch",
+   "name": "Arthur Mensch",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mistral AI",
+   "source": "https://www.wikidata.org/wiki/Q123758735",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ammathew",
+   "name": "Arun Mathew",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/arun-mathew",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chandna",
+   "name": "Asheem Chandna",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/asheem-chandna/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "asheeeeeshh",
+   "name": "Ashish Selvaraj",
+   "type": "founder",
+   "role": "Founder",
+   "org": "SideKit",
+   "source": "https://www.ycombinator.com/companies/sidekit",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "AstasiaMyers",
+   "name": "Astasia Myers",
+   "type": "investor",
+   "role": "Senior Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/astasia-myers",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "asenkut",
+   "name": "Aydin Senkut",
+   "type": "investor",
+   "role": "Founder, Managing Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/aydin-senkut",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "barathshankar",
+   "name": "Barath Shankar Subramanian",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/barath-shankar-subramanian",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "barrnanas",
+   "name": "Barr Yaron",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/barr-yaron",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BarryEggers",
+   "name": "Barry Eggers",
+   "type": "investor",
+   "role": "Co-Founder",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/barry-eggers",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bsomaia",
+   "name": "Bejul Somaia",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/bejul-somaia",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BenFletch11",
+   "name": "Ben Fletcher",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/ben-fletcher",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bhorowitz",
+   "name": "Ben Horowitz",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "benjlerer",
+   "name": "Ben Lerer",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Lerer Hippeau",
+   "source": "https://www.lererhippeau.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BenPortney",
+   "name": "Ben Portney",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "brobbs",
+   "name": "Ben Robbins",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/ben-robbins",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "thebent",
+   "name": "Ben Thompson",
+   "type": "founder",
+   "role": "Founder",
+   "org": "GitPrime",
+   "source": "https://www.ycombinator.com/companies/gitprime",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bertamato",
+   "name": "Bert Amato",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Golden Ventures",
+   "source": "https://www.golden.ventures/team",
+   "country": "CA",
+   "city": "Toronto",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "westcoastbill",
+   "name": "Bill Lee",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/bill-lee",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "btrenchard",
+   "name": "Bill Trenchard",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/bill-trenchard",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "biz",
+   "name": "Biz Stone",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Medium",
+   "source": "https://www.wikidata.org/wiki/Q879247",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bolu",
+   "name": "Bo Lu",
+   "type": "founder",
+   "role": "Founder",
+   "org": "FutureAdvisor",
+   "source": "https://www.ycombinator.com/companies/futureadvisor",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bogiebalkansky",
+   "name": "Bogomil Balkansky",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/bogomil-balkansky",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bwertz",
+   "name": "Boris Wertz",
+   "type": "investor",
+   "role": "Founding Partner",
+   "org": "Version One Ventures",
+   "source": "https://versionone.vc/team/",
+   "country": "CA",
+   "city": "Vancouver",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BradUSV",
+   "name": "Brad Burnham",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/brad-burnham",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bradflora",
+   "name": "Brad Flora",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/brad-flora",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BradSiegler",
+   "name": "Brad Siegler",
+   "type": "founder",
+   "role": "Founder",
+   "org": "EquipmentShare",
+   "source": "https://www.ycombinator.com/companies/equipmentshare",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shiftb",
+   "name": "Brandon Leonardo",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Instacart",
+   "source": "https://www.ycombinator.com/companies/instacart",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "breeves08",
+   "name": "Brandon Reeves",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/brandon-reeves",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BrendanLeeYoung",
+   "name": "Brendan Lee Young",
+   "type": "founder",
+   "role": "Founder",
+   "org": "SnapTrade",
+   "source": "https://www.ycombinator.com/companies/snaptrade",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "brettberson",
+   "name": "Brett Berson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/brett-berson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "brettdg",
+   "name": "Brett Gibson",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Initialized Capital",
+   "source": "https://initialized.com/people",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "brian_armstrong",
+   "name": "Brian Armstrong",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Coinbase",
+   "source": "https://www.ycombinator.com/companies/coinbase",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bchesky",
+   "name": "Brian Chesky",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Airbnb",
+   "source": "https://www.ycombinator.com/companies/airbnb",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bhalligan",
+   "name": "Brian Halligan",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/brian-halligan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "briankobus",
+   "name": "Brian Kobus",
+   "type": "investor",
+   "org": "OMERS Ventures",
+   "source": "https://www.omersventures.com/team",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "murr",
+   "name": "Brian Murray",
+   "type": "investor",
+   "role": "Partner & COO",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/brian-murray",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "briannoguchi",
+   "name": "Brian Noguchi",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Lever",
+   "source": "https://www.ycombinator.com/companies/lever",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "brittwalker_",
+   "name": "Brittany Walker",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/brittany-walker",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BRosenblatt4",
+   "name": "Bryan Rosenblatt",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/bryan-rosenblatt",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "caitlinbolnick1",
+   "name": "Caitlin Bolnick Rellas",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/caitlin-bolnick-rellas",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "calissinna",
+   "name": "Callie Lissinna",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Wyvern",
+   "source": "https://www.ycombinator.com/companies/wyvern",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "carl_eschenbach",
+   "name": "Carl Eschenbach",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/carl-eschenbach",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "fritjofsson",
+   "name": "Carl Fritjofsson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/carl-fritjofsson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "cee",
+   "name": "Carlos Eduardo Espinal",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/carlos-eduardo-espinal/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "caorilne",
+   "name": "Caroline Cochran",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Oklo",
+   "source": "https://www.ycombinator.com/companies/oklo",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "CarolineGoggs",
+   "name": "Caroline Goggins",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "caseyaylward",
+   "name": "Casey Aylward",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/casey-aylward",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ChadRigetti",
+   "name": "Chad Rigetti",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Rigetti Computing",
+   "source": "https://www.ycombinator.com/companies/rigetti-computing",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chamath",
+   "name": "Chamath Palihapitiya",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Social Capital",
+   "source": "https://www.wikidata.org/wiki/Q16734050",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "charlesforman",
+   "name": "Charles Forman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OMGPop",
+   "source": "https://www.ycombinator.com/companies/omgpop",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chudson",
+   "name": "Charles Hudson",
+   "type": "investor",
+   "org": "Precursor Ventures",
+   "source": "https://precursorvc.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chrisarsenault",
+   "name": "Chris Arsenault",
+   "type": "investor",
+   "role": "Co-Founder and Partner",
+   "org": "Inovia Capital",
+   "source": "https://x.com/chrisarsenault",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chriswbischoff",
+   "name": "Chris Bischoff",
+   "type": "investor",
+   "role": "COO GC Capital & Managing Director",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/chris-bischoff",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "cdixon",
+   "name": "Chris Dixon",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "chrisfralic",
+   "name": "Chris Fralic",
+   "type": "investor",
+   "role": "Board Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/board-partners/chris-fralic",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "spacemanchris1",
+   "name": "Chris Robson",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Wyvern",
+   "source": "https://www.ycombinator.com/companies/wyvern",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sacca",
+   "name": "Chris Sacca",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Lowercase Capital",
+   "source": "https://www.wikidata.org/wiki/Q5107961",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pronounced_kyle",
+   "name": "Christian Keil",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ChristinaPhili5",
+   "name": "Christina Melas-Kyriazi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/christina-melas-kyriazi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "golda",
+   "name": "Christopher Golda",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/christopher-golda",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "clairejyz",
+   "name": "Claire Zau",
+   "type": "investor",
+   "role": "Partner & New Media",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/claire-zau",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "conniechan",
+   "name": "Connie Chan",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ConnorLoveCA",
+   "name": "Connor Love",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "CorinneMRiley",
+   "name": "Corinne Riley",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/corinne-riley/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "CroomBeatty",
+   "name": "Croom Beatty",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/croom-beatty/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "daisydwolf",
+   "name": "Daisy Wolf",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "danielgross",
+   "name": "Daniel Gross",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Safe Superintelligence",
+   "source": "https://www.wikidata.org/wiki/Q19364797",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "danielkivatinos",
+   "name": "Daniel Kivatinos",
+   "type": "founder",
+   "role": "Founder",
+   "org": "DrChrono",
+   "source": "https://www.ycombinator.com/companies/drchrono",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "daniel_levine",
+   "name": "Daniel Levine",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/daniel-levine",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "danielyanisse",
+   "name": "Daniel Yanisse",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Checkr",
+   "source": "https://www.ycombinator.com/companies/checkr",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "cabellomania",
+   "name": "Danilo Cabello",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Venue.ink",
+   "source": "https://www.ycombinator.com/companies/venue-ink",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DarenMatsuoka",
+   "name": "Daren Matsuoka",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "davebalter",
+   "name": "Dave Balter",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/dave-balter",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "davemcclure",
+   "name": "Dave McClure",
+   "type": "investor",
+   "role": "Founder",
+   "org": "500 Global",
+   "source": "https://www.wikidata.org/wiki/Q3611266",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "davemuni",
+   "name": "Dave Munichiello",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/dave-munichiello",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dygk_0x1",
+   "name": "Dave Y. Kim",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Agentnoon",
+   "source": "https://www.ycombinator.com/companies/agentnoon",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "davidbeisel",
+   "name": "David Beisel",
+   "type": "investor",
+   "org": "NextView Ventures",
+   "source": "https://nextview.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dbeyer123",
+   "name": "David Beyer",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/david-beyer",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DavidCahn6",
+   "name": "David Cahn",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/david-cahn",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DavidGeorge83",
+   "name": "David George",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dhaber",
+   "name": "David Haber",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dhh",
+   "name": "David Heinemeier Hansson",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Ruby on Rails",
+   "source": "https://www.wikidata.org/wiki/Q719413",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kraneland",
+   "name": "David Krane",
+   "type": "investor",
+   "role": "CEO & Managing Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/david-krane",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dflieb",
+   "name": "David Lieb",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/david-lieb",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "drusenko",
+   "name": "David Rusenko",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Weebly",
+   "source": "https://www.ycombinator.com/companies/weebly",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DavidSacks",
+   "name": "David Sacks",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/david-sacks",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "schenkein",
+   "name": "David Schenkein",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/david-schenkein",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "davidu",
+   "name": "David Ulevitch",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "daxdasilva",
+   "name": "Dax Dasilva",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Lightspeed Commerce",
+   "source": "https://x.com/daxdasilva",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DeanMeyerrr",
+   "name": "Dean Meyer",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/dean-meyer",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "deedydas",
+   "name": "Deedy Das",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/deedy-das/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "deenashakir",
+   "name": "Deena Shakir",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/deena-shakir",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "demishassabis",
+   "name": "Demis Hassabis",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Google DeepMind",
+   "source": "https://www.wikidata.org/wiki/Q3022141",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "denismars",
+   "name": "Denis Mars",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Proxy",
+   "source": "https://www.ycombinator.com/companies/proxy",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "derekgxiao",
+   "name": "Derek Xiao",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/derek-xiao/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dittycheria",
+   "name": "Dev Ittycheria",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/dev-ittycheria",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hailpixel",
+   "name": "Devin Hunt",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/devin-hunt/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "devongall",
+   "name": "Devon Galloway",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Garage Capital",
+   "source": "https://www.garage.vc/",
+   "country": "CA",
+   "city": "Waterloo",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dharmesh",
+   "name": "Dharmesh Shah",
+   "type": "founder",
+   "role": "Founder",
+   "org": "HubSpot",
+   "source": "https://www.wikidata.org/wiki/Q112486721",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q5926631",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sdianahu",
+   "name": "Diana Hu",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/diana-hu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "DivyaDhulipala",
+   "name": "Divya Dhulipala",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Haystack",
+   "source": "https://haystack.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dzaporozhets",
+   "name": "Dmytro Zaporozhets",
+   "type": "founder",
+   "role": "Founder",
+   "org": "GitLab",
+   "source": "https://www.ycombinator.com/companies/gitlab",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dougleone",
+   "name": "Doug Leone",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/doug-leone",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "drewdurbin",
+   "name": "Drew Durbin",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Sendwave",
+   "source": "https://www.ycombinator.com/companies/sendwave",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "drewhouston",
+   "name": "Drew Houston",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Dropbox",
+   "source": "https://www.ycombinator.com/companies/dropbox",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "andrewoetting",
+   "name": "Drew Oetting",
+   "type": "investor",
+   "role": "Founding Partner",
+   "org": "8VC",
+   "source": "https://www.8vc.com/team/drew-oetting",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "zoink",
+   "name": "Dylan Field",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Figma",
+   "source": "https://www.wikidata.org/wiki/Q108871755",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q138548226",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ditzikow",
+   "name": "Dylan Itzikowitz",
+   "type": "investor",
+   "role": "Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/dylan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "edsim",
+   "name": "Ed Sim",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Boldstart Ventures",
+   "source": "https://www.wikidata.org/wiki/Q139564726",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eddie_eltoukhy",
+   "name": "Eddie Eltoukhy",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/eddie-eltoukhy/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eddylazzarin",
+   "name": "Eddy Lazzarin",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Dreddielicious",
+   "name": "Edvard Engesaeth",
+   "type": "founder",
+   "role": "Founder",
+   "org": "NURX",
+   "source": "https://www.ycombinator.com/companies/nurx",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "edawerd",
+   "name": "Edward Kim",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Gusto",
+   "source": "https://www.ycombinator.com/companies/gusto",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ecpantazi",
+   "name": "Elena Pantazi",
+   "type": "investor",
+   "role": "Partner & Head Of Platform",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/elena-pantazi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "elena_sakach",
+   "name": "Elena Sakach",
+   "type": "investor",
+   "role": "Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/elena-sakach",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "elijahconniff",
+   "name": "Eli Conniff",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/elijah-conniff",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "liz_harkavy",
+   "name": "Elizabeth Harkavy",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dunkhippo33",
+   "name": "Elizabeth Yin",
+   "type": "investor",
+   "org": "Hustle Fund",
+   "source": "https://www.hustlefund.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ElliotHershberg",
+   "name": "Elliot Hershberg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/elliot-hershberg",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "type": "founder",
+   "role": "Founder",
+   "org": "SpaceX",
+   "source": "https://www.wikidata.org/wiki/Q317521",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eshear",
+   "name": "Emmett Shear",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Twitch",
+   "source": "https://www.ycombinator.com/companies/twitch",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ericmander",
+   "name": "Eric Anderson",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/eric-anderson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ericbahn",
+   "name": "Eric Bahn",
+   "type": "investor",
+   "org": "Hustle Fund",
+   "source": "https://www.hustlefund.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "erichippeau",
+   "name": "Eric Hippeau",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Lerer Hippeau",
+   "source": "https://www.lererhippeau.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eliaw",
+   "name": "Eric Liaw",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/eric-liaw/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "etarczynski",
+   "name": "Eric Tarczynski",
+   "type": "investor",
+   "role": "Founder, Managing Partner",
+   "org": "Contrary",
+   "source": "https://contrary.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ejn",
+   "name": "Erik Nordlander",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/erik-nordlander",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "espricewright",
+   "name": "Erin Price-Wright",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ethanpronev",
+   "name": "Ethan Pronev",
+   "type": "founder",
+   "role": "Founder",
+   "org": "SideKit",
+   "source": "https://www.ycombinator.com/companies/sidekit",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eugenejylee",
+   "name": "Eugene Lee",
+   "type": "investor",
+   "org": "OMERS Ventures",
+   "source": "https://www.omersventures.com/team",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "eurie_kim",
+   "name": "Eurie Kim",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Forerunner Ventures",
+   "source": "https://www.forerunnerventures.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ev",
+   "name": "Ev Williams",
+   "type": "investor",
+   "role": "Co-Founder",
+   "org": "Obvious Ventures",
+   "source": "https://obvious.com/team/ev-williams/",
+   "checked": "2026-12-23",
+   "also": "Founder, Medium"
+  },
+  {
+   "handle": "MrsEvaLau",
+   "name": "Eva Lau",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Two Small Fish Ventures",
+   "source": "https://x.com/MrsEvaLau",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "evajsteinman",
+   "name": "Eva Steinman",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "evanspiegel",
+   "name": "Evan Spiegel",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Snap",
+   "source": "https://www.wikidata.org/wiki/Q15439301",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q27022329",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "evantana",
+   "name": "Evan Tana",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/evan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "f_fatemi21",
+   "name": "Faraz Fatemi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/faraz-fatemi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "far33d",
+   "name": "Fareed Mosavat",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "drfeifei",
+   "name": "Fei-Fei Li",
+   "type": "founder",
+   "role": "Founder",
+   "org": "World Labs",
+   "source": "https://www.wikidata.org/wiki/Q18686107",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "FHaskaraman",
+   "name": "Feyza Haskaraman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/feyza-haskaraman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "finn_meeks",
+   "name": "Finn Meeks",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/finn-meeks",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "fanjiewang",
+   "name": "Frank Wang",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenCode",
+   "source": "https://www.ycombinator.com/companies/opencode",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "fredwilson",
+   "name": "Fred Wilson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/fred-wilson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "fredlalonde",
+   "name": "Frederic Lalonde",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Hopper",
+   "source": "https://wellfound.com/p/frederic-lalonde",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "fffabulous",
+   "name": "Frédérique Dame",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/frederique-dame",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_fredrik",
+   "name": "Fredrik Cassel",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/fredrik-cassel",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "GEVS94",
+   "name": "Gabriel Vasquez",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "galeforceVC",
+   "name": "Gale Wilkinson",
+   "type": "investor",
+   "role": "Founder and Managing Partner",
+   "org": "VITALIZE",
+   "source": "https://www.vitalize.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "garrxth",
+   "name": "Garreth Lee",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mundo AI",
+   "source": "https://www.ycombinator.com/companies/mundo-ai",
+   "stage": "Growth",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "garrytan",
+   "name": "Garry Tan",
+   "type": "investor",
+   "role": "President & CEO",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/garry-tan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "garyvee",
+   "name": "Gary Vaynerchuk",
+   "type": "founder",
+   "role": "Founder",
+   "org": "VaynerMedia",
+   "source": "https://www.wikidata.org/wiki/Q3098629",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gauravgram",
+   "name": "Gaurav Gupta",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/gaurav-gupta",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gjain",
+   "name": "Gaurav Jain",
+   "type": "investor",
+   "role": "Co-Founder, Managing Partner",
+   "org": "Afore Capital",
+   "source": "https://www.afore.vc/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "justGLew",
+   "name": "Geoff Lewis",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Bedrock",
+   "source": "https://www.wikidata.org/wiki/Q68274313",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_georgerobson",
+   "name": "George Robson",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/george-robson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gopalkraman",
+   "name": "Gopal Raman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/gopal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gwintrob",
+   "name": "Gordon Wintrob",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Newfront",
+   "source": "https://www.ycombinator.com/companies/newfront-insurance",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "badgalgge",
+   "name": "Grace Ge",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/grace-ge",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "graceisford",
+   "name": "Grace Isford",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/grace-isford",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "grahambrown_",
+   "name": "Graham Brown",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Lerer Hippeau",
+   "source": "https://www.lererhippeau.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gdb",
+   "name": "Greg Brockman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenAI",
+   "source": "https://www.wikidata.org/wiki/Q100604534",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "grgyap",
+   "name": "Greg Yap",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/greg-yap/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "greybaker",
+   "name": "Grey Baker",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/grey-baker",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "appenz",
+   "name": "Guido Appenzeller",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Vercel",
+   "source": "https://www.wikidata.org/wiki/Q108496693",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "guruchahal",
+   "name": "Guru Chahal",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/guru-chahal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "iamgurusingh",
+   "name": "Guru Singh",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Scispot",
+   "source": "https://www.ycombinator.com/companies/scispot-io",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gustaf",
+   "name": "Gustaf Alstromer",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/gustaf-alstromer",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "guywuolletjr",
+   "name": "Guy Wuollet",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Hadley",
+   "name": "Hadley Harris",
+   "type": "investor",
+   "role": "Co-Founder & General Partner",
+   "org": "Eniac Ventures",
+   "source": "https://www.eniac.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "HanelBaveja",
+   "name": "Hanel Baveja",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/hanel-baveja",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "genophoria",
+   "name": "Hani Goodarzi",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/hani-goodarzi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hari_arul",
+   "name": "Hari Arul",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/hari-arul",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "harjtaggar",
+   "name": "Harj Taggar",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/harj-taggar",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "harleyf",
+   "name": "Harley Finkelstein",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/harley-finkelstein",
+   "checked": "2026-12-23",
+   "country": "CA"
+  },
+  {
+   "handle": "haroon",
+   "name": "Haroon Mokhtarzada",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Truebill",
+   "source": "https://www.ycombinator.com/companies/truebill",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Stolzy4",
+   "name": "Harris Stolzenberg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/harris-stolzenberg/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "harshilmathur",
+   "name": "Harshil Mathur",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Razorpay",
+   "source": "https://www.ycombinator.com/companies/razorpay",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "aroraharshita33",
+   "name": "Harshita Arora",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/harshita-arora",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hosseeb",
+   "name": "Haseeb Qureshi",
+   "type": "investor",
+   "org": "Dragonfly",
+   "source": "https://www.wikidata.org/wiki/Q141106748",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hayleybay",
+   "name": "Hayley Barna",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/hayley-barna",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "heatherpayne",
+   "name": "Heather Payne",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Juno College of Technology",
+   "source": "https://www.ycombinator.com/companies/juno-college-of-technology",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "htaneja",
+   "name": "Hemant Taneja",
+   "type": "investor",
+   "role": "CEO",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/hemant-taneja",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hdubugras",
+   "name": "Henrique Dubugras",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Brex",
+   "source": "https://www.ycombinator.com/companies/brex",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "idris",
+   "name": "Idris Mokhtarzada",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Truebill",
+   "source": "https://www.ycombinator.com/companies/truebill",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ilyaf",
+   "name": "Ilya Fushman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/ilya-fushman/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ilyasut",
+   "name": "Ilya Sutskever",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Safe Superintelligence",
+   "source": "https://www.wikidata.org/wiki/Q21712134",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "donutsdidthis",
+   "name": "Iris Choi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Floodgate",
+   "source": "https://www.floodgate.com/team/iris-choi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "isabellevop",
+   "name": "Isabelle Phelps",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lerer Hippeau",
+   "source": "https://www.lererhippeau.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Ivan_tsarynny",
+   "name": "Ivan Tsarynny",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Feroot Security",
+   "source": "https://www.ycombinator.com/companies/feroot-security",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jaltma",
+   "name": "Jack Altman",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Hydrazine Capital",
+   "source": "https://www.wikidata.org/wiki/Q136430975",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jack",
+   "name": "Jack Dorsey",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Block",
+   "source": "https://www.wikidata.org/wiki/Q335552",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q110778747",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jaisajnani",
+   "name": "Jai Sajnani",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/jai-sajnani",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JamesAlcorn94",
+   "name": "James Alcorn",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/james-alcorn",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jamescurrier",
+   "name": "James Currier",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "NFX",
+   "source": "https://www.nfx.com/team/james-currier",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dacostajam",
+   "name": "James da Costa",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "detweilerjames",
+   "name": "James Detweiler",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/james-detweiler",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jamescflynn1",
+   "name": "James Flynn",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/james-flynn",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jamesgreen2016",
+   "name": "James Green",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/james-green",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jamesjoaquin",
+   "name": "James Joaquin",
+   "type": "investor",
+   "role": "Co-Founder & Managing Director",
+   "org": "Obvious Ventures",
+   "source": "https://obvious.com/team/james-joaquin/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JamieRosenblatt",
+   "name": "Jamie Rosenblatt",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Golden Ventures",
+   "source": "https://www.golden.ventures/team",
+   "country": "CA",
+   "city": "Toronto",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jebannister",
+   "name": "Janet Bannister",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Staircase Ventures",
+   "source": "https://x.com/jebannister",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "snowmaker",
+   "name": "Jared Friedman",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/jared-friedman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jaredhecht",
+   "name": "Jared Hecht",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/jared-hecht",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jasondbornstein",
+   "name": "Jason Bornstein",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Forerunner Ventures",
+   "source": "https://www.forerunnerventures.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JasonSCui",
+   "name": "Jason Cui",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "goldlist",
+   "name": "Jason Goldlist",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Venue.ink",
+   "source": "https://www.ycombinator.com/companies/venue-ink",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rischter_scale",
+   "name": "Jason Risch",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/jason-risch/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jayair",
+   "name": "Jay V",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenCode",
+   "source": "https://www.ycombinator.com/companies/opencode",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jfgagne",
+   "name": "Jean-François Gagné",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Element AI",
+   "source": "https://x.com/jfgagne",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "stage": "Acquired",
+   "stageSource": "https://en.wikipedia.org/wiki/Element_AI",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jcfurstenberg",
+   "name": "Jeannette zu Fürstenberg",
+   "type": "investor",
+   "role": "President & Managing Director",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/jeannette-zu-furstenberg",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jeff",
+   "name": "Jeff Clavier",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Uncork Capital",
+   "source": "https://www.wikidata.org/wiki/Q62107409",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jefffluhr",
+   "name": "Jeff Fluhr",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/jeff-fluhr",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jeff_jordan",
+   "name": "Jeff Jordan",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jenniferhli",
+   "name": "Jennifer Li",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jkauf_mann",
+   "name": "Jeremy Kaufmann",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/jeremy-kaufmann",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jerrychen",
+   "name": "Jerry Chen",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/jerry-chen/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jesslionness",
+   "name": "Jessica Leão",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Jess_M_Schultz",
+   "name": "Jessica Schultz",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/jessica-schultz",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jimgoetz",
+   "name": "Jim Goetz",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/jim-goetz",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jgebbia",
+   "name": "Joe Gebbia",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Airbnb",
+   "source": "https://www.ycombinator.com/companies/airbnb",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JTLonsdale",
+   "name": "Joe Lonsdale",
+   "type": "investor",
+   "role": "Founder and Managing Partner",
+   "org": "8VC",
+   "source": "https://www.8vc.com/team/joe-lonsdale",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joeschmidtiv",
+   "name": "Joe Schmidt",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mejoff",
+   "name": "Joff Redfern",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/joff-redfern/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "johanbrenner",
+   "name": "Johan Brenner",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/johan-brenner",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JohnAguillard",
+   "name": "John Aguillard",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "backus",
+   "name": "John Backus",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Cognito",
+   "source": "https://www.ycombinator.com/companies/cognito",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Borthwick",
+   "name": "John Borthwick",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Betaworks",
+   "source": "https://www.betaworks.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "johnbuttrick",
+   "name": "John Buttrick",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/john-buttrick",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "collision",
+   "name": "John Collison",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Stripe",
+   "source": "https://www.ycombinator.com/companies/stripe",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "johndoerr",
+   "name": "John Doerr",
+   "type": "investor",
+   "role": "Chairman",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/john-doerr/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hu_j",
+   "name": "Johnny Hu, Ph.D.",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/johnny-hu/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jcal7",
+   "name": "Jon Callaghan",
+   "type": "investor",
+   "role": "Co-Founder",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/jon-callaghan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "heyjchu",
+   "name": "Jon Chu",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/jon-chu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "xuster",
+   "name": "Jon Xu",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/jon-xu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jonahcader",
+   "name": "Jonah Cader",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/jonah-cader",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Tocelot",
+   "name": "Jonathan Lai",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jturnersf",
+   "name": "Jonathan Turner",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/jonathan-turner",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jordanrcrook",
+   "name": "Jordan Crook",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Betaworks",
+   "source": "https://www.betaworks.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JordanJacobs10",
+   "name": "Jordan Jacobs",
+   "type": "investor",
+   "role": "Co-Founder and Managing Partner",
+   "org": "Radical Ventures",
+   "source": "https://x.com/JordanJacobs10",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jorgecondebio",
+   "name": "Jorge Conde",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joshbuckley",
+   "name": "Josh Buckley",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mino Games",
+   "source": "https://www.ycombinator.com/companies/mino-games",
+   "stage": "Growth",
+   "country": "CA",
+   "city": "Montréal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "josh_coyne",
+   "name": "Josh Coyne",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/josh-coyne/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joshk",
+   "name": "Josh Kopelman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/josh-kopelman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joshuareeves",
+   "name": "Josh Reeves",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Gusto",
+   "source": "https://www.ycombinator.com/companies/gusto",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "wolfejosh",
+   "name": "Josh Wolfe",
+   "type": "investor",
+   "role": "Partner and Co-Founder",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/josh-wolfe",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JoshLu",
+   "name": "Joshua Lu",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joubinmir",
+   "name": "Joubin Mirzadegan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/joubin-mirzadegan/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jpsanday",
+   "name": "JP Sanday",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/jp-sanday/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jscournoyer",
+   "name": "JS Cournoyer",
+   "type": "investor",
+   "org": "Real Ventures",
+   "source": "https://x.com/jscournoyer",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JulesMaltz",
+   "name": "Jules Maltz",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/jules-maltz/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JulieMarieWolf",
+   "name": "Julie Wolf",
+   "type": "investor",
+   "org": "2048 Ventures",
+   "source": "https://2048.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "julesyoo",
+   "name": "Julie Yoo",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "JulienBek",
+   "name": "Julien Bek",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/julien-bek",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jlemoine_algo",
+   "name": "Julien Lemoine",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Algolia",
+   "source": "https://www.ycombinator.com/companies/algolia",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BoleaJuliette",
+   "name": "Juliette Bolea",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/juliette-bolea/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Justin_Kahl",
+   "name": "Justin Kahl",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "justinkan",
+   "name": "Justin Kan",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Twitch",
+   "source": "https://www.ycombinator.com/companies/twitch",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "jmover",
+   "name": "Justin Overdorff",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/justin-overdorff",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "venturetwins",
+   "name": "Justine Moore",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kanugulati",
+   "name": "Kanu Gulati",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/kanu-gulati",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "karimfaris",
+   "name": "Karim Faris",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/karim-faris",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_kramki",
+   "name": "Karthik Ramakrishnan",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Armilla AI",
+   "source": "https://www.ycombinator.com/companies/armilla-ai",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "katkzhang",
+   "name": "Kat Zhang",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/kat-zhang",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "KateDMitchell",
+   "name": "Kate Mitchell",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/kate-mitchell",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "KTmBoyle",
+   "name": "Katherine Boyle",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "katie_haun",
+   "name": "Katie Haun",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Haun Ventures",
+   "source": "https://www.wikidata.org/wiki/Q115947491",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SFKatie",
+   "name": "Katie Riester",
+   "type": "investor",
+   "role": "Managing Director & General Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/katie-riester",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rabois",
+   "name": "Keith Rabois",
+   "type": "investor",
+   "role": "Managing Director",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/keith-rabois",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kenanhsaleh",
+   "name": "Kenan Saleh",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kgabura",
+   "name": "Kevin Gabura",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/kevin-gabura",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Kevin1Michael",
+   "name": "Kevin Michael",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Tempo",
+   "source": "https://www.ycombinator.com/companies/tempo-2",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kev_chn",
+   "name": "Kevin Niechen",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "8VC",
+   "source": "https://www.8vc.com/team/kevin-niechen",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kevin",
+   "name": "Kevin Systrom",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Artifact",
+   "source": "https://www.wikidata.org/wiki/Q10314243",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kevinzhang",
+   "name": "Kevin Zhang",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/kevin-zhang",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kimmaicutler",
+   "name": "Kim-Mai Cutler",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Initialized Capital",
+   "source": "https://initialized.com/people",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kimberlywtan",
+   "name": "Kimberly Tan",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kirstenagreen",
+   "name": "Kirsten Green",
+   "type": "investor",
+   "role": "Founder, Managing Partner",
+   "org": "Forerunner Ventures",
+   "source": "https://www.forerunnerventures.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kjsidz",
+   "name": "KJ Sidberry",
+   "type": "investor",
+   "role": "Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/kj-sidberry",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Konstantine",
+   "name": "Konstantine Buhler",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/konstantine-buhler",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "KBenna_",
+   "name": "Kris Bennatti",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Hudson Labs",
+   "source": "https://www.ycombinator.com/companies/hudson-labs",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kyeshwant",
+   "name": "Krishna Yeshwant",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/krishna-yeshwant",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "astrokristen",
+   "name": "Kristen Cote",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Wyvern",
+   "source": "https://www.ycombinator.com/companies/wyvern",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Kristine1ise",
+   "name": "Kristin McDonald",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Eniac Ventures",
+   "source": "https://www.eniac.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kurtis_broda",
+   "name": "Kurtis Broda",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Wyvern",
+   "source": "https://www.ycombinator.com/companies/wyvern",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "kwharrison13",
+   "name": "Kyle Harrison",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Contrary",
+   "source": "https://contrary.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "KyleHParrish",
+   "name": "Kyle Parrish",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/kyle-parrish",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lainypainter",
+   "name": "Lainy Painter Singh",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/lainy-painter-singh",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "xuezhao",
+   "name": "Lan Xuezhao",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Basis Set Ventures",
+   "source": "https://www.wikidata.org/wiki/Q134624967",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lnordwall",
+   "name": "Lars Nordwall",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/lars-nordwall",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "LauraLenz",
+   "name": "Laura Lenz",
+   "type": "investor",
+   "org": "OMERS Ventures",
+   "source": "https://www.omersventures.com/team",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "laurenmhreeder",
+   "name": "Lauren Reeder",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/lauren-reeder",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "leehower",
+   "name": "Lee Hower",
+   "type": "investor",
+   "org": "NextView Ventures",
+   "source": "https://nextview.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hypatiadotca",
+   "name": "Leigh Honeywell",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Tall Poppy",
+   "source": "https://www.ycombinator.com/companies/tall-poppy",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "LM_Braswell",
+   "name": "Leigh Marie Braswell",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/leigh-marie-braswell/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "custo_lejla",
+   "name": "Lejla Johnsen",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lennypruss",
+   "name": "Lenny Pruss",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/lenny-pruss",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lmcorrigan1",
+   "name": "Liam Corrigan",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/liam-corrigan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lisabethhan",
+   "name": "Lisa Han",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/lisa-han",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lishali88",
+   "name": "Lisha Li",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lizwessel",
+   "name": "Liz Wessel",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/liz-wessel",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "lpmo",
+   "name": "LP Maurice",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Busbud",
+   "source": "https://x.com/lpmo",
+   "country": "CA",
+   "city": "Montréal",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "LucasLGOliveira",
+   "name": "Lucas Oliveira",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/lucas-oliveira/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "LucianaLix",
+   "name": "Luciana Lixandru",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/luciana-lixandru",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_luigilacorte",
+   "name": "Luigi La Corte",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Provision",
+   "source": "https://www.ycombinator.com/companies/provision",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "madelineminshew",
+   "name": "Madeline Minshew",
+   "type": "investor",
+   "role": "Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/madeline-minshew",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mahaibrahim",
+   "name": "Maha Ibrahim",
+   "type": "investor",
+   "org": "Canaan Partners",
+   "source": "https://www.wikidata.org/wiki/Q102513005",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mamoonha",
+   "name": "Mamoon Hamid",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/mamoon-hamid/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MarHershenson",
+   "name": "Mar Hershenson",
+   "type": "investor",
+   "role": "Founder Managing Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/mar-hershenson/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pmarca",
+   "name": "Marc Andreessen",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "marcbhargava",
+   "name": "Marc Bhargava",
+   "type": "investor",
+   "role": "Managing Director",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/marc-bhargava",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mcuban",
+   "name": "Mark Cuban",
+   "type": "investor",
+   "role": "Co-founder",
+   "org": "2929 Entertainment",
+   "source": "https://www.wikidata.org/wiki/Q318503",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mjacobstein",
+   "name": "Mark Jacobstein",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/mark",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "marklxu1",
+   "name": "Mark Xu",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/mark-xu/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MSchlueterMoore",
+   "name": "Marrissa Moore",
+   "type": "investor",
+   "org": "OMERS Ventures",
+   "source": "https://www.omersventures.com/team",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "martin_casado",
+   "name": "Martin Casado",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "BornsteinMatt",
+   "name": "Matt Bornstein",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MattGoldenVP",
+   "name": "Matt Golden",
+   "type": "investor",
+   "role": "Founder and Managing Partner",
+   "org": "Golden Ventures",
+   "source": "https://www.golden.ventures/team",
+   "country": "CA",
+   "city": "Toronto",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mattcharris",
+   "name": "Matt Harris",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/matt-harris",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "matthuang",
+   "name": "Matt Huang",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Paradigm",
+   "source": "https://www.wikidata.org/wiki/Q141812268",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "photomatt",
+   "name": "Matt Mullenweg",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Automattic",
+   "source": "https://www.wikidata.org/wiki/Q92877",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mmurph",
+   "name": "Matt Murphy",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/matt-murphy/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mattjackrob",
+   "name": "Matt Robinson",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/matt-robinson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MaxwellAbram",
+   "name": "Max Abram",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/max-abram",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "max",
+   "name": "Max Mullen",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Instacart",
+   "source": "https://www.ycombinator.com/companies/instacart",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MaxMusing",
+   "name": "Max Musing",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Basedash",
+   "source": "https://www.ycombinator.com/companies/basedash",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "MaxCasal13",
+   "name": "Maximiliano Casal",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Nowports",
+   "source": "https://www.ycombinator.com/companies/nowports",
+   "stage": "Early",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "melodykoh",
+   "name": "Melody Koh",
+   "type": "investor",
+   "org": "NextView Ventures",
+   "source": "https://nextview.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "merritthummer",
+   "name": "Merritt Hummer",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/merritt-hummer",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "miakrishh",
+   "name": "Mia Krishnamurthy",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/mia-krishnamurthy",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mkatchen",
+   "name": "Michael Katchen",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Wealthsimple",
+   "source": "https://x.com/mkatchen",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "michaellitt",
+   "name": "Michael Litt",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Garage Capital",
+   "source": "https://www.garage.vc/",
+   "country": "CA",
+   "city": "Waterloo",
+   "checked": "2026-12-23",
+   "also": "Founder, Vidyard"
+  },
+  {
+   "handle": "mcbmichael",
+   "name": "Michael McBride",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "GV",
+   "source": "https://www.gv.com/team/michael-mcbride",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mignano",
+   "name": "Michael Mignano",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/mike-mignano",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Mike_Rob_Craft",
+   "name": "Michael Robinson",
+   "type": "investor",
+   "role": "Partner, Head Of Investment team",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/michael-robinson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mikeyyyzhao",
+   "name": "Michael Zhao",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Eniac Ventures",
+   "source": "https://www.eniac.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mkotting",
+   "name": "Michiel Kotting",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/michiel-kotting",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dauber",
+   "name": "Mike Dauber",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/mike-dauber",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mikeyk",
+   "name": "Mike Krieger",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Artifact",
+   "source": "https://www.wikidata.org/wiki/Q10329947",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "m2jr",
+   "name": "Mike Maples, Jr.",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Floodgate",
+   "source": "https://www.floodgate.com/team/mike-maples-jr",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mikemarg_",
+   "name": "Mike Marg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/mike-marg",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mmccauley",
+   "name": "Mike McCauley",
+   "type": "investor",
+   "org": "Garage Capital",
+   "source": "https://www.garage.vc/",
+   "country": "CA",
+   "city": "Waterloo",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "michaelmontano",
+   "name": "Mike Montano",
+   "type": "investor",
+   "role": "Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/mike-montano",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mvernal",
+   "name": "Mike Vernal",
+   "type": "investor",
+   "org": "Conviction",
+   "source": "https://www.conviction.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mkclements",
+   "name": "Miles Clements",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/miles-clements",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "molly_alter",
+   "name": "Molly Alter",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/molly-alter",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "1mor_chen",
+   "name": "Mor Chen",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/mor-chen/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "itsbeecher",
+   "name": "Murat Bicer",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/murat-bicer",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mustafasuleyman",
+   "name": "Mustafa Suleyman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Inflection AI",
+   "source": "https://www.wikidata.org/wiki/Q16847797",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "NadiaCochinwala",
+   "name": "Nadia Cochinwala",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Kleiner Perkins",
+   "source": "https://www.kleinerperkins.com/people/nadia-cochinwala/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "naijide_a",
+   "name": "Naijide Anwaer",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mundo AI",
+   "source": "https://www.ycombinator.com/companies/mundo-ai",
+   "stage": "Growth",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nancyzwang",
+   "name": "Nancy Wang",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/nancy-wang",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "npilosof",
+   "name": "Naomi Pilosof Ionita",
+   "type": "investor",
+   "role": "Board Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/naomi-pilosof-ionita/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "natfriedman",
+   "name": "Nat Friedman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Xamarin",
+   "source": "https://www.wikidata.org/wiki/Q92955",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "natashasharma",
+   "name": "Natasha Sharma",
+   "type": "investor",
+   "role": "Principal",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/natasha-sharma",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nateps",
+   "name": "Nate Smith",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Lever",
+   "source": "https://www.ycombinator.com/companies/lever",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nathanblec",
+   "name": "Nathan Blecharczyk",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Airbnb",
+   "source": "https://www.ycombinator.com/companies/airbnb",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "naval",
+   "name": "Naval Ravikant",
+   "type": "founder",
+   "role": "Founder",
+   "org": "AngelList",
+   "source": "https://www.wikidata.org/wiki/Q84323677",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "neerajarora",
+   "name": "Neeraj Arora",
+   "type": "investor",
+   "role": "CEO India, MENA & Managing Director",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/neeraj-arora",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "neimanmathew",
+   "name": "Neiman Mathew",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/neiman-mathew/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nickfrosst",
+   "name": "Nick Frosst",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Cohere",
+   "source": "https://x.com/aidangomez/status/2077772685921165403",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nickgrossman",
+   "name": "Nick Grossman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/nick-grossman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dessaigne",
+   "name": "Nicolas Dessaigne",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/nicolas-dessaigne",
+   "checked": "2026-12-23",
+   "also": "Founder, Algolia"
+  },
+  {
+   "handle": "nicoleahjohnson",
+   "name": "Nicole Johnson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Forerunner Ventures",
+   "source": "https://www.forerunnerventures.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nihalmehta",
+   "name": "Nihal Mehta",
+   "type": "investor",
+   "role": "Co-Founder & General Partner",
+   "org": "Eniac Ventures",
+   "source": "https://www.eniac.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "uninsightful",
+   "name": "Nikhil Raman",
+   "type": "investor",
+   "role": "Investment Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/nikhil-raman",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "nikipez",
+   "name": "Niki Pezeshki",
+   "type": "investor",
+   "role": "Senior Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/niki-pezeshki",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ninaachadjian",
+   "name": "Nina Achadjian",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/nina-achadjian/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "whoisnnamdi",
+   "name": "Nnamdi Iregbulem",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/nnamdi-iregbulem",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "0x4e53",
+   "name": "Noah Stanford",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Repacket",
+   "source": "https://www.ycombinator.com/companies/repacket",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "oyhsu",
+   "name": "Oliver Hsu",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "omooretweets",
+   "name": "Olivia Moore",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "palmerluckey",
+   "name": "Palmer Luckey",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Oculus VR",
+   "source": "https://www.wikidata.org/wiki/Q16269109",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pjparson",
+   "name": "Pär-Jörgen Pärson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/par-jorgen-parson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "parkerconrad",
+   "name": "Parker Conrad",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Rippling",
+   "source": "https://www.ycombinator.com/companies/rippling",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "gradypb",
+   "name": "Pat Grady",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/pat-grady",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "patrickc",
+   "name": "Patrick Collison",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Stripe",
+   "source": "https://www.ycombinator.com/companies/stripe",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "patrickhannigan",
+   "name": "Patrick Hannigan",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Hive",
+   "source": "https://www.ycombinator.com/companies/hive",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "PatrickLor",
+   "name": "Patrick Lor",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Panache Ventures",
+   "source": "https://x.com/PatrickLor",
+   "country": "CA",
+   "city": "Calgary",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "paulg",
+   "name": "Paul Graham",
+   "type": "investor",
+   "role": "Co-Founder",
+   "org": "Y Combinator",
+   "source": "https://www.wikidata.org/wiki/Q92650",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pejmannozad",
+   "name": "Pejman Nozad",
+   "type": "investor",
+   "role": "Founding Managing Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/pejman-nozad/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "joseluisagell",
+   "name": "Pepe Agell",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/pepe-agell/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "peteflint",
+   "name": "Pete Flint",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "NFX",
+   "source": "https://www.nfx.com/team/pete-flint",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "koomen",
+   "name": "Pete Koomen",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/pete-koomen",
+   "checked": "2026-12-23",
+   "also": "Founder, Optimizely"
+  },
+  {
+   "handle": "pxd",
+   "name": "Peter Deng",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/peter-deng",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "peterjhebert",
+   "name": "Peter Hébert",
+   "type": "investor",
+   "role": "Partner and Co-Founder",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/peter-hebert",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "PeterL4e",
+   "name": "Peter Levine",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "peterlsvp",
+   "name": "Peter Nieh",
+   "type": "investor",
+   "role": "Co-Founder",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/peter-nieh",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "specht_p",
+   "name": "Peter Specht",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/peter-specht",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "peterthiel",
+   "name": "Peter Thiel",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Founders Fund",
+   "source": "https://www.wikidata.org/wiki/Q705525",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pbotteri",
+   "name": "Philippe Botteri",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/philippe-botteri",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "phillipwei",
+   "name": "Phillip Wei",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenInvest",
+   "source": "https://www.ycombinator.com/companies/openinvest",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pbetouin",
+   "name": "Pierre Betouin",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Sqreen",
+   "source": "https://www.ycombinator.com/companies/sqreen",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "pranavreddy",
+   "name": "Pranav Reddy",
+   "type": "investor",
+   "org": "Conviction",
+   "source": "https://www.conviction.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "myprasanna",
+   "name": "Prasanna S",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Rippling",
+   "source": "https://www.ycombinator.com/companies/rippling",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "prashanthp",
+   "name": "Prashanth Prakash",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/prashanth-prakash",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "prateekmehta42",
+   "name": "Prateek Mehta",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/prateek",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "prathikhosalli",
+   "name": "Prathik Hosalli",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/prathik-hosalli",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "prayanks",
+   "name": "Prayank Swaroop",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/prayank-swaroop",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "puneet324",
+   "name": "Puneet Agarwal",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/puneet-agarwal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rfgarcia",
+   "name": "Rafael Garcia",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Clever",
+   "source": "https://www.ycombinator.com/companies/clever",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "RaghuRaghuram",
+   "name": "Raghu Raghuram",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rajesh_swamin",
+   "name": "Rajesh Swaminathan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/rajesh-swaminathan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rak_garg",
+   "name": "Rak Garg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/rak-garg",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vcrama",
+   "name": "Rama Sekhar",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/rama-sekhar/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "raphaelschaad",
+   "name": "Raphael Schaad",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/raphael-schaad",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "guptark22",
+   "name": "Ravi Gupta",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/ravi-gupta",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ravi_lsvp",
+   "name": "Ravi Mhatre",
+   "type": "investor",
+   "role": "Partner & Co-Founder",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/ravi-mhatre",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ravirajjain",
+   "name": "Raviraj Jain",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/raviraj-jain",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rebeccakaden",
+   "name": "Rebecca Kaden",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Union Square Ventures",
+   "source": "https://www.usv.com/people/rebecca-kaden",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "reedhastings",
+   "name": "Reed Hastings",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Netflix",
+   "source": "https://www.wikidata.org/wiki/Q7306657",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q116452644",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "reidRMC",
+   "name": "Reid Christian",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/reid-christian",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "reidhoffman",
+   "name": "Reid Hoffman",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/reid-hoffman/",
+   "checked": "2026-12-23",
+   "also": "Founder, LinkedIn"
+  },
+  {
+   "handle": "rsohoni",
+   "name": "Reshma Sohoni",
+   "type": "investor",
+   "role": "Co-Founder & Managing Partner",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/reshma-sohoni/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "RWong",
+   "name": "Rich Wong",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/rich-wong",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ralfonsi",
+   "name": "Richard Alfonsi",
+   "type": "investor",
+   "role": "Board Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/board-partners/richard-alfonsi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "robgo",
+   "name": "Rob Go",
+   "type": "investor",
+   "org": "NextView Ventures",
+   "source": "https://nextview.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "robhayes",
+   "name": "Rob Hayes",
+   "type": "investor",
+   "role": "Board Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/board-partners/rob-hayes",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rodriscoll",
+   "name": "Rory O'Driscoll",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/rory-odriscoll",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rowancockett",
+   "name": "Rowan Cockett",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Curvenote",
+   "source": "https://www.ycombinator.com/companies/curvenote",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rsanghvi",
+   "name": "Ruchi Sanghvi",
+   "type": "investor",
+   "role": "Founder and General Partner",
+   "org": "South Park Commons",
+   "source": "https://www.southparkcommons.com/team/ruchi-sanghvi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "invoker",
+   "name": "Ryan Holmes",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Hootsuite",
+   "source": "https://www.wikidata.org/wiki/Q15623499",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rrhoover",
+   "name": "Ryan Hoover",
+   "type": "investor",
+   "role": "Founder",
+   "org": "Weekend Fund",
+   "source": "https://weekend.fund/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "rmcentush",
+   "name": "Ryan McEntush",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "typesfast",
+   "name": "Ryan Petersen",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Flexport",
+   "source": "https://www.ycombinator.com/companies/flexport",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ryanbsells",
+   "name": "Ryan Sells",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/ryan-sells/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ryanjsweeney",
+   "name": "Ryan Sweeney",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/ryan-sweeney",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "saammotamedi",
+   "name": "Saam Motamedi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/saam-motamedi/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "saarsaar",
+   "name": "Saar Gur",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "CRV",
+   "source": "https://www.crv.com/team/saar-gur",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Sabina_Smith_",
+   "name": "Sabina Smith",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/sabina-smith",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sach_pat",
+   "name": "Sachin Patel",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/sachin-patel",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sama",
+   "name": "Sam Altman",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OpenAI",
+   "source": "https://www.wikidata.org/wiki/Q7407093",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "seisler1",
+   "name": "Sam Eisler",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/sam-eisler",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "skg_accel",
+   "name": "Sameer Gandhi",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/sameer-gandhi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SamirKaul1",
+   "name": "Samir Kaul",
+   "type": "investor",
+   "role": "Founding Partner and Managing Director",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/samir-kaul",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SanjotMalhi",
+   "name": "Sanjot Malhi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/sanjot-malhi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "santiago__rdz",
+   "name": "Santiago Rodriguez",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SaraIttelson",
+   "name": "Sara Ittelson",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/sara-ittelson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sarahcat21",
+   "name": "Sarah Catanzaro",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/sarah-catanzaro",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "saranormous",
+   "name": "Sarah Guo",
+   "type": "investor",
+   "org": "Conviction",
+   "source": "https://www.conviction.com/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "hesspresso_",
+   "name": "Sarah Hess",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/sarah-hess",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SarahDingWang",
+   "name": "Sarah Wang",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "productfella",
+   "name": "Satya Singh",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Scispot",
+   "source": "https://www.ycombinator.com/companies/scispot-io",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sfriend37",
+   "name": "Scott Friend",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Bain Capital Ventures",
+   "source": "https://baincapitalventures.com/team/scott-friend",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SeanHughes92",
+   "name": "Sean Hughes",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Evidence",
+   "source": "https://www.ycombinator.com/companies/evidence",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sean__whit",
+   "name": "Sean Whitney",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/sean-whitney",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SebastianCaliri",
+   "name": "Sebastian Caliri",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "8VC",
+   "source": "https://www.8vc.com/team/sebastian-caliri",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "mejiasebas",
+   "name": "Sebastian Mejia",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Rappi",
+   "source": "https://www.ycombinator.com/companies/rappi",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "seeamshahidnoor",
+   "name": "Seeam Noor",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "seema_amble",
+   "name": "Seema Amble",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "semil",
+   "name": "Semil Shah",
+   "type": "investor",
+   "role": "Founding Partner",
+   "org": "Haystack",
+   "source": "https://haystack.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SepandD",
+   "name": "Sepand Dyanatkar",
+   "type": "founder",
+   "role": "Founder",
+   "org": "OnDeck AI",
+   "source": "https://www.ycombinator.com/companies/ondeck-ai",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SethGRosenberg",
+   "name": "Seth Rosenberg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/seth-rosenberg/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "farshchi",
+   "name": "Shahin Farshchi, PhD",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lux Capital",
+   "source": "https://www.luxcapital.com/people/shahin-farshchi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shangdaxu",
+   "name": "Shangda Xu",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shardul_shah",
+   "name": "Shardul Shah",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/shardul-shah/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shashank_kr",
+   "name": "Shashank Kumar",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Razorpay",
+   "source": "https://www.ycombinator.com/companies/razorpay",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shaunmmaguire",
+   "name": "Shaun Maguire",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/shaun-maguire",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shawnvc",
+   "name": "Shawn Carolan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/shawn-carolan/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "skirani",
+   "name": "Shekhar Kirani",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/shekhar-kirani",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shiyankoh",
+   "name": "Shiyan Koh",
+   "type": "investor",
+   "role": "Co-Founder, General Partner",
+   "org": "Hustle Fund",
+   "source": "https://www.hustlefund.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shravangreddy",
+   "name": "Shravan Reddy",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/shravan-reddy/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_shreya_s",
+   "name": "Shreya Shekhar",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/shreya-shekhar/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shreyas_garg3",
+   "name": "Shreyas Garg",
+   "type": "investor",
+   "role": "Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/shreyas-garg/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shrutimerch",
+   "name": "Shruti Merchant",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/shruti-merchant/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shuooo",
+   "name": "Shuo Wang",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Deel",
+   "source": "https://www.ycombinator.com/companies/deel",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "SiaHouchangnia",
+   "name": "Sia Houchangnia",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/sia-houchangnia/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "siddharthvader_",
+   "name": "Siddharth Ramakrishnan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/siddharth-ramakrishnan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "simonratner",
+   "name": "Simon Ratner",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Proxy",
+   "source": "https://www.ycombinator.com/companies/proxy",
+   "stage": "Acquired",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "simonschmincke",
+   "name": "Simon Schmincke",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/simon-schmincke",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "skydayton",
+   "name": "Sky Dayton",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Craft Ventures",
+   "source": "https://www.craftventures.com/team/sky-dayton",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sofiadolfe",
+   "name": "Sofia Dolfe",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/sofia-dolfe/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "someshdash",
+   "name": "Somesh Dash",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "IVP",
+   "source": "https://www.ivp.com/team/somesh-dash/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sonalidr",
+   "name": "Sonali De Rycker",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/sonali-de-rycker",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "w1tness1ngh",
+   "name": "Sonali Singh",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/sonali-singh",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "soniaarrison",
+   "name": "Sonia Arrison",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/sonia-arrison",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sonyatweetybird",
+   "name": "Sonya Huang",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/sonya-huang",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sophia_luo_",
+   "name": "Sophia Luo",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Greylock",
+   "source": "https://greylock.com/team/sophia-luo/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "spenserskates",
+   "name": "Spenser Skates",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Amplitude",
+   "source": "https://www.ycombinator.com/companies/amplitude",
+   "stage": "Public",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "staceycurry",
+   "name": "Stacey Bishop",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Scale Venture Partners",
+   "source": "https://www.scalevp.com/team/stacey-bishop",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "shelgesson",
+   "name": "Staffan Helgesson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Creandum",
+   "source": "https://creandum.com/team/staffan-helgesson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stan_chudnovsky",
+   "name": "Stan Chudnovsky",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "NFX",
+   "source": "https://www.nfx.com/team/stan-chudnovsky",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stephpalmeri",
+   "name": "Stephanie Palmeri",
+   "type": "investor",
+   "org": "NextView Ventures",
+   "source": "https://nextview.vc/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stephzhan",
+   "name": "Stephanie Zhan",
+   "type": "investor",
+   "role": "Investor",
+   "org": "Sequoia Capital",
+   "source": "https://sequoiacap.com/people/stephanie-zhan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "steph_zhang",
+   "name": "Stephenie Zhang",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stevejpurves",
+   "name": "Steve Purves",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Curvenote",
+   "source": "https://www.ycombinator.com/companies/curvenote",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "Bad2theSloane",
+   "name": "Steve Sloane",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/steve-sloane/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stewart",
+   "name": "Stewart Butterfield",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Slack",
+   "source": "https://www.wikidata.org/wiki/Q1561837",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "subratamitra",
+   "name": "Subrata Mitra",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/subrata-mitra",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "suhail",
+   "name": "Suhail Doshi",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mixpanel",
+   "source": "https://www.ycombinator.com/companies/mixpanel",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "speechu",
+   "name": "Sundeep Peechu",
+   "type": "investor",
+   "role": "Managing Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/sundeep-peechu",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "dhaliwas",
+   "name": "Sunil Dhaliwal",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Amplify Partners",
+   "source": "https://www.amplifypartners.com/team/sunil-dhaliwal",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "sstrohband",
+   "name": "Sven Strohband",
+   "type": "investor",
+   "role": "Partner and Managing Director",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/sven-strohband",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "talmorgenstern",
+   "name": "Tal Morgenstern",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/tal-morgenstern",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ttrefren",
+   "name": "Tim Trefren",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Mixpanel",
+   "source": "https://www.ycombinator.com/companies/mixpanel",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "timt",
+   "name": "Tim Tully",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/tim-tully/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "timy0ung",
+   "name": "Tim Young",
+   "type": "investor",
+   "role": "Co-Founder & General Partner",
+   "org": "Eniac Ventures",
+   "source": "https://www.eniac.vc/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "TimmySeto",
+   "name": "Timothy Seto",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Forge Automation",
+   "source": "https://www.ycombinator.com/companies/forge-automation",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tecoker",
+   "name": "Tobi Coker",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/tobi-coker",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tobi",
+   "name": "Tobias Lütke",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Shopify",
+   "source": "https://www.wikidata.org/wiki/Q20684647",
+   "stage": "Public",
+   "stageSource": "https://www.wikidata.org/wiki/Q7501150",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tjack",
+   "name": "Todd Jackson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "First Round Capital",
+   "source": "https://www.firstround.com/team/investing/todd-jackson",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tom_wils",
+   "name": "Tom Wilson",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/tom-wilson/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tomerlondon",
+   "name": "Tomer London",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Gusto",
+   "source": "https://www.ycombinator.com/companies/gusto",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tjpoutanen",
+   "name": "Tomi Poutanen",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Signal 1",
+   "source": "https://x.com/tjpoutanen",
+   "country": "CA",
+   "city": "Toronto",
+   "check": "x-profile",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tonidotorg",
+   "name": "Toni Schneider",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/toni-schneider",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tonysphere",
+   "name": "Tony Conrad",
+   "type": "investor",
+   "role": "Partner",
+   "org": "True Ventures",
+   "source": "https://www.trueventures.com/team/tony-conrad",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "TonyShiOfficial",
+   "name": "Tony Shi",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/tony-shi",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "travisk",
+   "name": "Travis Kalanick",
+   "type": "founder",
+   "role": "Founder",
+   "org": "CloudKitchens",
+   "source": "https://www.wikidata.org/wiki/Q7836291",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tkexpress11",
+   "name": "Troy Kirwin",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "bosmeny",
+   "name": "Tyler Bosmeny",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/tyler-bosmeny",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "tysosin",
+   "name": "Tyler Sosin",
+   "type": "investor",
+   "role": "Board Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/tyler-sosin/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "UrskaSrsen",
+   "name": "Urska Srsen",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Bellabeat",
+   "source": "https://www.ycombinator.com/companies/bellabeat",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vas",
+   "name": "Vas Natarajan",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Accel",
+   "source": "https://www.accel.com/team/vas-natarajan",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "venkyganesan",
+   "name": "Venky Ganesan",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Menlo Ventures",
+   "source": "https://menlovc.com/team/venky-ganesan/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vintweeta",
+   "name": "Vineeta Agarwala",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vkhosla",
+   "name": "Vinod Khosla",
+   "type": "investor",
+   "org": "Khosla Ventures",
+   "source": "https://www.khoslaventures.com/team/vinod-khosla/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "VitalikButerin",
+   "name": "Vitalik Buterin",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Ethereum",
+   "source": "https://www.wikidata.org/wiki/Q16197959",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vivianmshen",
+   "name": "Vivian Midha Shen",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Y Combinator",
+   "source": "https://www.ycombinator.com/people/vivian-midha%20shen",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vivfaga",
+   "name": "Viviana Faga",
+   "type": "investor",
+   "role": "General Partner",
+   "org": "Felicis",
+   "source": "https://www.felicis.com/team/viviana-faga",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "vladimirloktev",
+   "name": "Vlad Loktev",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "Index Ventures",
+   "source": "https://www.indexventures.com/team/vlad-loktev/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "callmevlad",
+   "name": "Vlad Magdalin",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Webflow",
+   "source": "https://www.ycombinator.com/companies/webflow",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "wadefoster",
+   "name": "Wade Foster",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Zapier",
+   "source": "https://www.ycombinator.com/companies/zapier",
+   "stage": "Growth",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "walter_raftus",
+   "name": "Walter Raftus",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Forge Automation",
+   "source": "https://www.ycombinator.com/companies/forge-automation",
+   "stage": "Early",
+   "country": "CA",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "wwshaef",
+   "name": "Warren Shaeffer",
+   "type": "investor",
+   "role": "Venture Partner",
+   "org": "Pear VC",
+   "source": "https://pear.vc/members/warren-shaeffer/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "wen_xs",
+   "name": "Wendy Xiao",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Northzone",
+   "source": "https://www.northzone.com/team/wendy-xiao",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "_billiambennett",
+   "name": "Will Bennett",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Seedcamp",
+   "source": "https://seedcamp.com/people/will-bennett/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "wakohler",
+   "name": "Will Kohler",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Lightspeed Venture Partners",
+   "source": "https://www.lsvp.com/team/will-kohler",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "will_mckelvey",
+   "name": "Will McKelvey",
+   "type": "investor",
+   "role": "Principal",
+   "org": "Lerer Hippeau",
+   "source": "https://www.lererhippeau.com/team",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "ylecun",
+   "name": "Yann LeCun",
+   "type": "founder",
+   "role": "Founder",
+   "org": "Advanced Machine Intelligence",
+   "source": "https://www.wikidata.org/wiki/Q3571662",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "stuffyokodraws",
+   "name": "Yoko Li",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "yuris",
+   "name": "Yuri Sagalov",
+   "type": "investor",
+   "role": "Managing Director",
+   "org": "General Catalyst",
+   "source": "https://www.generalcatalyst.com/team/yuri-sagalov",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "zakdoric",
+   "name": "Zak Doric",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "zanelackey",
+   "name": "Zane Lackey",
+   "type": "investor",
+   "role": "Investment team",
+   "org": "a16z",
+   "source": "https://a16z.com/team/",
+   "checked": "2026-12-23"
+  },
+  {
+   "handle": "zcperret",
+   "name": "Zoe Perret",
+   "type": "investor",
+   "role": "Partner",
+   "org": "Initialized Capital",
+   "source": "https://initialized.com/people",
+   "checked": "2026-12-23"
+  }
+ ]
+}
