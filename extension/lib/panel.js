@@ -13,16 +13,17 @@ button{background:none;border:0;padding:0;cursor:pointer;transition:color .12s e
 button:active{transform:scale(.97)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 textarea:focus-visible{outline:0}
-.head{display:flex;align-items:center;gap:10px;padding:12px 16px;min-height:44px}
+.head{display:flex;align-items:center;gap:10px 14px;padding:12px 16px;min-height:44px}
 .mark{flex:none;width:20px;height:20px;color:var(--accent)}
 .title{flex:1;min-width:0;font-weight:700;margin:0;font-size:15px}
+.head .link{margin-inline-start:auto}
 .link{color:var(--soft);font-size:13px;line-height:16px;padding:6px 0}
 .link:hover{color:var(--text);text-decoration:underline}
 .filters{display:flex;gap:14px}
 .filters button{font-size:13px;line-height:16px;color:var(--soft);padding:6px 0}
 .filters button:hover,.filters [aria-pressed=true]{color:var(--text)}
 .filters [aria-pressed=true]{font-weight:700}
-.row,.cols{display:grid;grid-template-columns:minmax(0,1fr) repeat(4,48px) 48px;align-items:center;padding:0 16px;border-top:1px solid var(--line)}
+.row,.cols{display:grid;grid-template-columns:minmax(0,1fr) 54px repeat(3,46px) 62px;align-items:center;padding:0 16px;border-top:1px solid var(--line)}
 .row{padding-block:9px;color:inherit;text-decoration:none;transition:background-color .12s ease-out}
 .row:hover{background:var(--hover)}
 .cols button{font-size:12px;line-height:16px;color:var(--soft);padding:7px 0;text-align:center;white-space:nowrap}
@@ -55,7 +56,7 @@ textarea:focus-visible{outline:0}
 .note:focus-within{box-shadow:inset 2px 0 var(--accent)}
 .bad{color:#d4183d}.qn:not([data-theme=light]) .bad{color:#ff7a8a}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@container (max-width:480px){.row,.cols{grid-template-columns:minmax(0,1fr) repeat(4,34px) 42px}.cols button,.cols .end{font-size:11px;letter-spacing:-.02em}.head{flex-wrap:wrap}.title{flex-basis:70%}}
+@container (max-width:480px){.row,.cols{grid-template-columns:minmax(0,1fr) 44px 34px 32px 40px 54px}.cols button,.cols .end{font-size:11px;letter-spacing:-.02em}.head{flex-wrap:wrap}.title{flex-basis:70%}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 `;
   const VIA = {

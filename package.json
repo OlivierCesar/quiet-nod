@@ -7,7 +7,7 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "test": "node --test test/unit.test.js",
-    "test:browser": "node test/browser.mjs",
+    "test:browser": "node test/browser.mjs chrome --layout=old && node test/browser.mjs chrome --layout=new",
     "build": "node tools/build.mjs",
     "check:directory": "node tools/check-directory.mjs"
   },

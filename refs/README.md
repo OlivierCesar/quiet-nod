@@ -17,4 +17,4 @@ The images are not in the repo (they are other people's work). Screenshots taken
 | mercury | https://mercury.com | Numbers set plainly, no decoration around them | None found |
 
 X itself (https://x.com) is the main reference: the panel must look like it belongs there.
-A logged-out X page refused the headless browser on this date, so X's look was rebuilt from known values, not measured.
+A logged-out X page refused the headless browser. The panel was later checked on one signed-in X profile, in the dark theme.

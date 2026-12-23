@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>X stand-in</title>
+<!-- A stand-in for X: same kind of markup and single-page navigation, drawn late on purpose. Not X's code.
+     Two layouts. old = data-testid names. new = the December 2026 layout: no data-testid, <main>, <h1>, li[data-key]. -->
+<style>*{box-sizing:border-box}html{overflow-y:scroll}body{margin:0;font:15px/20px TwitterChirp,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--t);--t:#0f1419;--s:#536471;--l:#eff3f4;--b:#0f1419;--bt:#fff}
+body.dim{--t:#f7f9f9;--s:#8b98a5;--l:#38444d;--b:#eff3f4;--bt:#0f1419}body.dark{--t:#e7e9ea;--s:#71767b;--l:#2f3336;--b:#eff3f4;--bt:#0f1419}
+a{color:inherit;text-decoration:none}#app{display:grid;grid-template-columns:88px minmax(0,600px) 350px;gap:0 28px;max-width:1094px;margin:0 auto}.pc{border-inline:1px solid var(--l);min-height:100vh;margin-inline-start:-28px;width:calc(100% + 28px)}
+@media(max-width:1000px){#app{grid-template-columns:minmax(0,1fr)}header,[data-testid=sidebarColumn]{display:none}.pc{margin:0;width:100%}}
+.bar{display:flex;gap:24px;padding:8px 16px;height:53px;align-items:center;font-weight:700;font-size:20px}.ban{height:200px;background:#aab8c2}.pic{width:134px;height:134px;border-radius:50%;background:#536471;margin:-68px 0 0 16px}.p{padding:0 16px 12px}.s{color:var(--s)}h2{font-size:20px;line-height:24px;margin:0}
+[role=tablist]{display:flex;border-bottom:1px solid var(--l)}[data-orientation]>[role=tablist]>*{flex:1}[role=tab]{flex:1;text-align:center;padding:16px 4px;color:var(--s);font-weight:500}[role=tab][aria-selected=true]{color:var(--t);font-weight:700;box-shadow:inset 0 -4px #1d9bf0}
+.cell{display:flex;gap:8px;padding:12px 16px}.av{width:40px;height:40px;border-radius:50%;background:#8899a6;flex:none;display:block}.mini{width:20px;height:20px;border-radius:50%;background:#8899a6;display:inline-block;margin-inline-end:-6px;border:2px solid var(--l)}li{list-style:none}.fb{display:flex;gap:16px;align-items:center;margin-top:12px;font-size:13px}.card{border:1px solid var(--l);border-radius:16px;margin-top:64px}.card h2{padding:12px 16px}.post{padding:12px 16px;border-bottom:1px solid var(--l);min-height:90px}.go{background:var(--b);color:var(--bt);border-radius:99px;padding:8px 16px;font-weight:700;float:right;margin:12px 16px}</style></head>
+<body><div id="react-root"><div id="app"><header role="banner"></header><main role="main"><div class="pc" data-testid="primaryColumn"><div id="col"></div></div></main><div data-testid="sidebarColumn" id="side"></div></div></div>
+<script>
+const NEW = "__LAYOUT__" === "new"; if (NEW) document.querySelector(".pc").removeAttribute("data-testid");
+const DATA = window.__DATA__; const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const theme = localStorage.theme || 'light'; const BG = { light: 'rgb(255, 255, 255)', dim: 'rgb(21, 32, 43)', dark: 'rgb(0, 0, 0)' };
+window.setTheme = (t) => { localStorage.theme = t; document.body.className = t; document.body.style.backgroundColor = BG[t]; }; setTheme(theme);
+window.keys = []; document.addEventListener('keydown', (e) => { const el = e.target; if (!/INPUT|TEXTAREA/.test(el.tagName)) window.keys.push(e.key); });
+const cell = (h) => NEW ? newRow(h, `user-${h}`) : `<div data-testid="cellInnerDiv"><button type="button" data-testid="UserCell" class="cell" style="all:unset;display:flex;gap:8px;padding:12px 16px"><div data-testid="UserAvatar-Container-${h}"><a href="/${h}" class="av"></a></div><div><a href="/${h}"><b><span>Account ${h}</span></b></a><br><a href="/${h}" class="s"><span>@${h}</span></a><div>Bio with a link to <a href="/someone_else">@someone_else</a></div></div></button></div>`;
+const newPerson = (h) => `<div class="cell" role="link" tabindex="0" data-href="/${h}"><a href="/${h}" aria-hidden="true" tabindex="-1"></a><a href="/${h}" class="av"></a><div><a href="/${h}"><div dir="auto"><b>Account ${h}</b></div></a><a href="/${h}" class="s"><span dir="ltr">@${h}</span></a><div dir="auto">Bio with a link to <a href="/someone_else">@someone_else</a></div></div></div>`;
+const newRow = (h, key) => `<li data-index="0" data-key="${key}">${newPerson(h)}</li>`;
+const tabs = (label, items, cur) => NEW ? `<div class="tabbox"><div data-orientation="horizontal"><div role="tablist">${items.map(([n, u]) => `<a href="${u}" role="tab" aria-selected="${u.toLowerCase() === cur}"><span aria-hidden="true">${n}</span></a>`).join('')}</div></div></div>` : `<nav aria-label="${label}" role="navigation"><div role="tablist">${items.map(([n, u]) => `<div role="presentation" style="flex:1;display:flex"><a href="${u}" role="tab" aria-selected="${u.toLowerCase() === cur}"><span>${n}</span></a></div>`).join('')}</div></nav>`;
+let run = 0, more = null;
+function draw() {
+  const me = ++run, [h = '', sub = ''] = location.pathname.split('/').filter(Boolean), col = document.getElementById('col'), cur = location.pathname.toLowerCase().replace(/\/$/, '');
+  more = null;
+  // X changes the address first and swaps the page a little later. The old rows stay on screen meanwhile.
+  setTimeout(() => {
+    if (me !== run) return; const p = DATA[h.toLowerCase()] || {};
+    if (!h || h === 'home') { col.replaceChildren($(`<div class="post" >Home. <a href="/first_co">First Co</a></div>`)); return; }
+    if (sub === 'status') { col.replaceChildren($('<div class="post">A post</div>')); return; }
+    if (['followers', 'verified_followers', 'followers_you_follow', 'following'].includes(sub)) {
+      const items = [['Verified Followers', 'verified_followers'], ['Followers you know', 'followers_you_follow'], ['Followers', 'followers'], ['Following', 'following']].map(([n, u]) => [n, `/${h}/${u}`]);
+      const list = (p.lists || {})[sub] || []; const sec = $(NEW ? '<section><h2 style="font-size:0">Timeline</h2><ul id="rows" style="list-style:none;margin:0;padding:0"></ul></section>' : '<section role="region"><h1 class="s" style="font-size:0">Timeline</h1><div id="rows"></div></section>');
+      // The tabs change at once, the rows arrive later: the worst moment for a careless reader.
+      const old = col.querySelector('section'); const box = $(`<div><div class="bar"><h2>${esc(p.name || h)}</h2><span class="s">@${h}</span></div>${tabs('Follow lists', items, cur)}</div>`);
+      if (old) box.append(old); col.replaceChildren(box);
+      setTimeout(() => { if (me !== run) return; old?.remove(); box.append(sec); const rows = sec.querySelector('#rows'); let at = 0;
+        more = () => { if (at >= list.length) return; rows.insertAdjacentHTML('beforeend', list.slice(at, at += 20).map(cell).join('')); }; more();
+        if (p.module && NEW) sec.querySelector("#rows").insertAdjacentHTML("afterbegin", `<li data-key="who-to-follow-1"><h2>Who to follow</h2>${p.module.map(newPerson).join("")}</li>`);
+        else if (p.module) sec.insertAdjacentHTML('beforeend', `<div><h2 role="heading">Who to follow</h2></div>${p.module.map(cell).join('')}`); }, 300);
+      return;
+    }
+    const fb = !p.followedBy ? '' : NEW ? `<div class="fb"><a aria-hidden="true" tabindex="-1" href="/${h}/followers_you_follow"><i class="mini"></i></a><a href="/${h}/followers_you_follow"><span class="s">${esc(p.followedBy.text)}</span></a></div>` : `<a href="/${h}/followers_you_follow" class="fb"><span>${(p.followedBy.handles || []).map((x) => `<span data-testid="UserAvatar-Container-${x}" class="mini"></span>`).join('')}</span><span class="s">${esc(p.followedBy.text)}</span></a>`;
+    const who = NEW ? `<div><span><h1 dir="auto" style="margin:0;font-size:20px">${esc(p.name || h)}</h1></span><span dir="ltr" class="s">@${h}</span></div><div dir="auto" style="margin:12px 0;overflow-wrap:anywhere">${esc(p.bio || 'An invented account used only for testing.')}</div>`
+      : `<div data-testid="UserName"><div><b style="font-size:20px"><span>${esc(p.name || h)}</span></b><div class="s"><span>@${h}</span></div></div></div><div data-testid="UserDescription" style="margin:12px 0;overflow-wrap:anywhere">${esc(p.bio || 'An invented account used only for testing.')}</div>`;
+    col.replaceChildren($(`<div><div class="bar"><h2>${esc(p.name || h)}</h2></div><div><div class="ban"></div><span class="go">Follow</span><div class="pic"></div><div class="p">${who}<div><a href="/${h}/following"><b>312</b> <span class="s">Following</span></a> &nbsp; <a href="/${h}/verified_followers"><b>4,180</b> <span class="s">Followers</span></a></div>${fb}</div></div>${NEW ? '<div tabindex="-1">' : ''}${window.noTabs ? '' : tabs('Profile timelines', [['Posts', '/' + h], ['Replies', `/${h}/with_replies`], ['Media', `/${h}/media`]], cur)}<section>${'<div class="post" ><b>A post</b><br>Some words in a post.</div>'.repeat(6)}</section>${NEW ? '</div>' : ''}</div>`));
+  }, 60);
+  setTimeout(() => { document.getElementById('side').innerHTML = `<div class="card"><h2>Who to follow</h2>${(window.__SIDE__ || []).map(cell).join('')}</div>`; }, 30);
+}
+window.go = (u) => { history.pushState({}, '', u); draw(); scrollTo(0, 0); };
+document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href^="/"]'); if (a) { e.preventDefault(); go(a.getAttribute('href')); } });
+addEventListener('popstate', draw); addEventListener('scroll', () => { if (innerHeight + scrollY > document.body.scrollHeight - 300) more?.(); });
+draw();
+</script></body></html>
