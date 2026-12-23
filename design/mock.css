@@ -1,0 +1,7 @@
+/* A drawn stand-in for an X profile. Fake account, fake people. */
+*{box-sizing:border-box}body{margin:0;font:15px/20px TwitterChirp,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f1419;background:#fff}
+.app{display:grid;grid-template-columns:88px 600px 350px;gap:0 28px;width:1100px;margin:0 auto}.rail{border-right:1px solid #eff3f4;margin-right:-28px}.main{border-right:1px solid #eff3f4;min-height:1000px}
+.ban{height:200px;background:#cfd9de}.top{display:flex;justify-content:space-between;padding:12px 16px 0}.av{width:134px;height:134px;border-radius:50%;background:#536471;border:4px solid #fff;margin-top:-78px}
+.fol{height:36px;padding:0 16px;border-radius:99px;background:#0f1419;color:#fff;font-weight:700;border:0}.id{padding:4px 16px 12px}.id b{font-size:20px;line-height:24px;display:block}.soft{color:#536471}.id p{margin:12px 0}
+.tabs{display:flex;border-bottom:1px solid #eff3f4}.tabs span{flex:1;text-align:center;padding:16px;font-weight:500;color:#536471}.tabs span:first-child{color:#0f1419;font-weight:700;box-shadow:inset 0 -4px #1d9bf0}
+.side{padding-top:8px}.search{height:44px;border:1px solid #cfd9de;border-radius:99px;padding:11px 20px;color:#536471;margin-bottom:16px}.card{border:1px solid #eff3f4;border-radius:16px;margin-bottom:16px;overflow:hidden}.card h2{font-size:20px;line-height:24px;margin:0;padding:12px 16px}

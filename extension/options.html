@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Quiet Nod settings</title><link rel="stylesheet" href="options.css"></head>
+<body>
+<main>
+  <header><img src="icons/48.png" width="32" height="32" alt=""><h1>Quiet Nod</h1></header>
+  <p class="lead">Open an X profile and see which known investors and founders you have already seen following it. Everything is kept in this browser.</p>
+  <p id="message" role="status" hidden></p>
+
+  <section>
+    <h2>Reading pages</h2>
+    <label class="switch"><input type="checkbox" id="learn"><span>Remember who follows whom from the lists I open</span></label>
+    <p>Quiet Nod reads the follower lists, Following lists and "Followed by" lines that X has already drawn on your screen. It never scrolls, clicks, or loads anything by itself.</p>
+    <p><strong>Please know the risk.</strong> X's terms of service forbid scraping "in any form" without permission. Quiet Nod only reads what you open, but X could still object, and X can limit accounts. It is off until you turn it on.</p>
+    <p id="stats"></p>
+    <div class="acts"><button id="clearFollows" class="danger">Delete what was learned</button></div>
+  </section>
+
+  <section>
+    <h2>Your notes</h2>
+    <p id="noteStats"></p>
+    <p>The file holds your notes and what was learned. It never holds your X API token. Importing adds to what you have; if a note exists in both, the newer one stays.</p>
+    <div class="acts"><button id="export">Export to a file</button><button id="import">Import a file</button><input type="file" id="file" accept="application/json,.json" hidden><button id="clearNotes" class="danger">Delete all notes</button></div>
+  </section>
+
+  <section>
+    <h2>X API <small>optional, costs money, untested</small></h2>
+    <p>If you have your own X developer account, Quiet Nod can ask the official X API for an account's followers. X charges you US$0.01 for each account it returns (price read on 23 December 2026). It runs only when you press the button on a profile. This part was built from X's documents and has not been tried with a real token.</p>
+    <label class="field"><span>Bearer token</span><input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="Paste your token"></label>
+    <label class="field"><span>Followers read per press</span><select id="apiRows"><option value="100">100 (up to US$1.01)</option><option value="200">200 (up to US$2.01)</option><option value="500">500 (up to US$5.01)</option><option value="1000">1,000 (up to US$10.01)</option></select></label>
+    <p>The token is stored in this browser without encryption and is sent only to api.x.com. Set a spending limit in your X developer account first.</p>
+    <div class="acts"><button id="apiOn">Save and turn on</button><button id="apiOff" class="danger" hidden>Turn off and forget the token</button><span id="apiState"></span></div>
+  </section>
+
+  <section>
+    <h2>Demo mode</h2>
+    <label class="switch"><input type="checkbox" id="demo"><span>Show invented people on every profile, for screenshots</span></label>
+  </section>
+
+  <section>
+    <h2>People we know</h2>
+    <p id="dirInfo"></p>
+    <input type="search" id="find" placeholder="Search by name, handle, fund or company" aria-label="Search people">
+    <table><thead><tr><th>Name</th><th>Role</th><th>Stage</th><th>Source</th></tr></thead><tbody id="people"></tbody></table>
+    <button id="morePeople">Show more</button>
+  </section>
+</main>
+<dialog id="confirm"><p id="confirmText"></p><div class="acts"><button id="yes" class="danger">Delete</button><button id="no">Keep</button></div></dialog>
+<script src="lib/core.js"></script><script src="options.js"></script>
+</body>
+</html>

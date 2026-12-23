@@ -4,3 +4,4 @@ refs/*
 .env*
 *.log
 NOTES.md
+test/out/
